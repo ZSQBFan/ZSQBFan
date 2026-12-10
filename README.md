@@ -12,6 +12,10 @@
 
 支持自动更新、确认后更新或仅保存草稿，可预览改动并恢复到之前的技能版本。
 
+**[dsh-haptics](https://github.com/ZSQBFan/dsh-haptics)**
+
+一个 macOS 上的 DeepSeek Harness Desktop 触觉反馈插件。指针滑过侧栏的功能入口、工作区或会话行时，触控板会随滑动速度和手指压力给出轻震。项目仍处于早期开发阶段。
+
 ## 不活跃项目
 
 - **[ambient-dashboard](https://github.com/ZSQBFan/ambient-dashboard)** — macOS Übersicht 桌面组件，提供时钟、音乐封面与系统状态。
